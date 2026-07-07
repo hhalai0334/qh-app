@@ -1,0 +1,1 @@
+import{Na as n}from"./chunk-TKPAUAK7.js";var e=class i{transform(r){let t=typeof r=="string"?parseFloat(r):r??0;if(Number.isNaN(t))return"Rs 0";let s=Math.abs(t%1)>.001;return`Rs ${t.toLocaleString("en-PK",{minimumFractionDigits:s?2:0,maximumFractionDigits:2})}`}static \u0275fac=function(t){return new(t||i)};static \u0275pipe=n({name:"rs",type:i,pure:!0})};export{e as a};

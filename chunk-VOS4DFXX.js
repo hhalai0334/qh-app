@@ -1,0 +1,1 @@
+var e={bank_charges:"Bank Charges",administrative:"Administrative",utilities:"Utilities",rent:"Rent",transport:"Transport",refreshments:"Refreshments",charity_welfare:"Charity / Welfare",event:"Event",stationery:"Stationery",miscellaneous:"Miscellaneous"};export{e as a};
